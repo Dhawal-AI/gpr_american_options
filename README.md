@@ -1,6 +1,8 @@
 # American Basket Option Pricing — Kernel Regression & Multi-Fidelity GPR
 
 **Machine Learning for Quantitative Finance | HEC Paris MFin**
+**Prof. Ahmed Kebaier | Due: May 1st, 2026**
+
 ---
 
 ## Overview
@@ -69,7 +71,3 @@ $$\mathbf{K} = \begin{bmatrix} k_L(X_L, X_L) + \sigma_{\varepsilon,L}^2 I & \rho
 - Input features: full per-asset moneyness vector `x = S₀/K ∈ ℝᵈ`
 - LHS design of 20–30 points in a ±15% neighbourhood of `S₀`
 - Hyperparameter layout: `[logsigma_L, logtheta_L_1..D, logsigma_δ, logtheta_δ_1..D, ρ, log_ε_L, log_ε_H]`
-
----
-
-## Repository Structure
